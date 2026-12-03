@@ -109,7 +109,7 @@ wheels = [
 
 [[package]]
 name = "autoevals"
-version = "0.4.1"
+version = "0.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "chevron" },
@@ -117,9 +117,9 @@ dependencies = [
     { name = "polyleven" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4e/a5/2d6f51f81ff375cfb7596ce6e36c3335025a28befd38378153388dd6cdfd/autoevals-0.4.1.tar.gz", hash = "sha256:2285d46a1e6fa20cfb7db412e4b7b1e16008f7f22fef8108fcef46b6b43082f7", size = 68758, upload-time = "2026-10-21T01:36:39.299Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9f/9f/7afd74258532101d66009814526480bde66528b0a17e9e91b60ac401afd5/autoevals-0.5.0.tar.gz", hash = "sha256:f3254c3bfcbe7e678b7b3f9d6eded8b9e44b5af3ae6d047ed4e3facb57ceab10", size = 71686, upload-time = "2026-11-19T17:27:00.87Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4a/50/532ead5704aebb873a4697f6208a84edbe5f0d43114b516348e8d2c68b46/autoevals-0.4.1-py3-none-any.whl", hash = "sha256:8daa690bc717a7d085a6b9e971e3b71c03d1f6b9bf259c0daea7781d0173a45f", size = 75551, upload-time = "2026-10-21T01:36:37.739Z" },
+    { url = "https://files.pythonhosted.org/packages/66/ce/c8b0728d3ba4e14bbaf15094313ea990e8dac0d0d54ec047f54022b88634/autoevals-0.5.0-py3-none-any.whl", hash = "sha256:5d3bbdfb88ac930a6b2d45654c0b350dd51cc2a0c79bac157e07bf04cf43ccbd", size = 80870, upload-time = "2026-11-19T17:26:59.393Z" },
 ]
 
 [[package]]
@@ -2168,7 +2168,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "autoevals", specifier = ">=0.0.130,<0.5" },
+    { name = "autoevals", specifier = ">=0.0.130,<0.6" },
     { name = "langchain", specifier = ">=1.3.14,<2" },
     { name = "langchain-openai", specifier = ">=1.4.3,<1.8" },
     { name = "langgraph", specifier = ">=1.2.10,<2" },
